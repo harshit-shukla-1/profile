@@ -3,50 +3,50 @@ import { Camera, Map, Coffee, Compass, Music, Palette } from 'lucide-react';
 
 export const PersonalTab = () => {
   return (
-    <div className="animate-in fade-in slide-in-from-bottom-8 duration-700 delay-150 fill-mode-both">
-      <div className="text-center mb-10">
-        <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-4">Life Outside the Terminal</h2>
-        <p className="text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
-          A glimpse into my personal interests, hobbies, and adventures when I'm not building data pipelines or reading history books.
+    <div className="animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-150 fill-mode-both relative z-10">
+      <div className="text-center mb-16">
+        <h2 className="text-4xl font-serif text-stone-800 dark:text-stone-100 mb-6 italic">Life & Pursuits</h2>
+        <p className="text-stone-600 dark:text-stone-400 max-w-xl mx-auto font-light leading-relaxed">
+          The quieter moments. A curated collection of my personal interests, creative hobbies, and adventures away from the screen.
         </p>
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
         <PlaceholderCard 
-          icon={<Camera size={32} />} 
+          icon={<Camera size={24} strokeWidth={1.5} />} 
           title="Photography" 
-          color="bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400" 
+          color="bg-white/40 dark:bg-stone-900/40 text-stone-600 dark:text-stone-300" 
           height="h-64"
         />
         <PlaceholderCard 
-          icon={<Map size={32} />} 
-          title="Travel" 
-          color="bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400" 
+          icon={<Map size={24} strokeWidth={1.5} />} 
+          title="Wanderlust" 
+          color="bg-rose-50/50 dark:bg-rose-950/20 text-rose-700 dark:text-rose-300" 
           height="h-48"
         />
         <PlaceholderCard 
-          icon={<Coffee size={32} />} 
-          title="Coffee Brewing" 
-          color="bg-stone-200 text-stone-700 dark:bg-stone-800 dark:text-stone-300" 
+          icon={<Coffee size={24} strokeWidth={1.5} />} 
+          title="Coffee" 
+          color="bg-stone-100/50 dark:bg-stone-800/30 text-stone-700 dark:text-stone-400" 
           height="h-64"
         />
         <PlaceholderCard 
-          icon={<Compass size={32} />} 
-          title="Hiking" 
-          color="bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400" 
+          icon={<Compass size={24} strokeWidth={1.5} />} 
+          title="Exploration" 
+          color="bg-amber-50/50 dark:bg-amber-950/20 text-amber-700 dark:text-amber-400" 
           height="h-56"
         />
         <PlaceholderCard 
-          icon={<Music size={32} />} 
-          title="Music" 
-          color="bg-indigo-100 text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-400" 
+          icon={<Music size={24} strokeWidth={1.5} />} 
+          title="Melodies" 
+          color="bg-white/40 dark:bg-stone-900/40 text-stone-600 dark:text-stone-300" 
           height="h-72"
           className="md:-mt-16"
         />
         <PlaceholderCard 
-          icon={<Palette size={32} />} 
-          title="Design" 
-          color="bg-fuchsia-100 text-fuchsia-600 dark:bg-fuchsia-900/30 dark:text-fuchsia-400" 
+          icon={<Palette size={24} strokeWidth={1.5} />} 
+          title="Artistry" 
+          color="bg-rose-50/50 dark:bg-rose-950/20 text-rose-700 dark:text-rose-300" 
           height="h-56"
         />
       </div>
@@ -55,9 +55,9 @@ export const PersonalTab = () => {
 };
 
 const PlaceholderCard = ({ icon, title, color, height, className = "" }: { icon: React.ReactNode, title: string, color: string, height: string, className?: string }) => (
-  <div className={`rounded-3xl flex flex-col items-center justify-center p-6 transition-all duration-300 hover:scale-[1.02] cursor-pointer shadow-sm hover:shadow-md ${color} ${height} ${className}`}>
-    <div className="mb-4 opacity-80">{icon}</div>
-    <h4 className="font-bold text-lg opacity-90">{title}</h4>
-    <span className="text-xs font-medium uppercase tracking-wider mt-2 opacity-60">Coming Soon</span>
+  <div className={`rounded-[2rem] flex flex-col items-center justify-center p-6 transition-all duration-700 hover:scale-[1.02] cursor-pointer backdrop-blur-md border border-white/60 dark:border-white/5 shadow-[0_4px_20px_rgb(0,0,0,0.02)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] ${color} ${height} ${className}`}>
+    <div className="mb-4 opacity-70">{icon}</div>
+    <h4 className="font-serif text-xl opacity-90 mb-2">{title}</h4>
+    <span className="text-[10px] font-medium uppercase tracking-[0.2em] opacity-40">Unfolding soon</span>
   </div>
 );

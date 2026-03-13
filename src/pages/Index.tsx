@@ -8,33 +8,47 @@ const Index = () => {
   const [activeTab, setActiveTab] = useState<"professional" | "personal">("professional");
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 font-sans selection:bg-indigo-200 selection:text-indigo-900">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+    <div className="min-h-screen bg-[#FAFAF9] dark:bg-[#1C1917] font-sans selection:bg-rose-200 selection:text-rose-900 relative overflow-hidden transition-colors duration-1000">
+      
+      {/* Soft Romantic Ambient Background */}
+      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-rose-200/40 dark:bg-rose-900/20 rounded-full blur-[120px] mix-blend-multiply dark:mix-blend-screen animate-pulse duration-[8000ms]"></div>
+        <div className="absolute top-[20%] right-[-10%] w-[50%] h-[50%] bg-amber-100/50 dark:bg-amber-900/10 rounded-full blur-[150px] mix-blend-multiply dark:mix-blend-screen"></div>
+        <div className="absolute bottom-[-10%] left-[20%] w-[60%] h-[60%] bg-stone-200/50 dark:bg-stone-800/30 rounded-full blur-[150px] mix-blend-multiply dark:mix-blend-screen"></div>
+      </div>
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 relative z-10">
         
         <Hero />
 
-        {/* Custom Pill Tab Switcher */}
-        <div className="flex justify-center mt-12 mb-16 animate-in fade-in duration-700 delay-100 fill-mode-both">
-          <div className="bg-white dark:bg-slate-900 p-1.5 rounded-full shadow-sm border border-slate-200 dark:border-slate-800 flex space-x-1">
+        {/* Elegant Minimalist Tab Switcher */}
+        <div className="flex justify-center mt-16 mb-20 animate-in fade-in duration-1000 delay-300">
+          <div className="flex space-x-12 border-b border-stone-200 dark:border-stone-800 pb-4">
             <button
               onClick={() => setActiveTab("professional")}
-              className={`px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
+              className={`text-lg transition-all duration-500 relative ${
                 activeTab === "professional"
-                  ? "bg-slate-900 text-white dark:bg-indigo-600 shadow-md"
-                  : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
+                  ? "text-rose-800 dark:text-rose-300 font-serif italic"
+                  : "text-stone-400 dark:text-stone-500 hover:text-stone-600 dark:hover:text-stone-300 font-light"
               }`}
             >
               Professional
+              {activeTab === "professional" && (
+                <span className="absolute -bottom-[17px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-rose-500 dark:bg-rose-400"></span>
+              )}
             </button>
             <button
               onClick={() => setActiveTab("personal")}
-              className={`px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
+              className={`text-lg transition-all duration-500 relative ${
                 activeTab === "personal"
-                  ? "bg-slate-900 text-white dark:bg-indigo-600 shadow-md"
-                  : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
+                  ? "text-rose-800 dark:text-rose-300 font-serif italic"
+                  : "text-stone-400 dark:text-stone-500 hover:text-stone-600 dark:hover:text-stone-300 font-light"
               }`}
             >
               Personal
+              {activeTab === "personal" && (
+                <span className="absolute -bottom-[17px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-rose-500 dark:bg-rose-400"></span>
+              )}
             </button>
           </div>
         </div>
@@ -46,7 +60,7 @@ const Index = () => {
 
       </div>
       
-      <div className="pb-8">
+      <div className="pb-8 relative z-10">
         <MadeWithDyad />
       </div>
     </div>
