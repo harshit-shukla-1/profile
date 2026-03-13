@@ -8,19 +8,16 @@
   <rect width="100" height="100" rx="24" fill="url(#bg)"/>
   <g font-family="Georgia, 'Times New Roman', serif" font-weight="bold">
     
-    <!-- The S (Bottom layer) -->
-    <text x="68" y="70" font-size="44" font-style="italic" fill="#f59e0b" text-anchor="middle">S</text>
-    
-    <!-- The Double-Barred Dollar Sign (Middle layer) -->
-    <g opacity="0.6">
-      <text x="50" y="74" font-size="56" fill="#ffffff" text-anchor="middle">S</text>
+    <!-- The Double-Barred Dollar Sign (Bottom layer) -->
+    <g opacity="0.5">
+      <text x="50" y="74" font-size="64" fill="#ffffff" text-anchor="middle">S</text>
       <!-- 2 perpendicular vertical lines -->
-      <rect x="45" y="24" width="2.5" height="56" fill="#ffffff" rx="1" />
-      <rect x="52.5" y="24" width="2.5" height="56" fill="#ffffff" rx="1" />
+      <rect x="44" y="20" width="3" height="64" fill="#ffffff" rx="1.5" />
+      <rect x="53" y="20" width="3" height="64" fill="#ffffff" rx="1.5" />
     </g>
 
     <!-- The H (Top layer) -->
-    <text x="32" y="60" font-size="44" fill="#fecdd3" text-anchor="middle">H</text>
+    <text x="50" y="72" font-size="60" fill="#fecdd3" text-anchor="middle">H</text>
     
   </g>
 </svg>

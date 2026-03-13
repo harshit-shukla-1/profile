@@ -8,33 +8,28 @@ interface HeroProps {
 export const Hero = ({ onNavigate }: HeroProps) => {
   return (
     <div className="flex flex-col items-center text-center space-y-8 py-16 animate-in fade-in slide-in-from-bottom-8 duration-1000">
-      {/* Soft, glowing avatar placeholder with H $ S Monogram */}
+      {/* Soft, glowing avatar placeholder with H $ Monogram */}
       <div className="relative w-32 h-32 md:w-40 md:h-40 group cursor-default">
         <div className="absolute inset-0 bg-rose-300 dark:bg-rose-900 rounded-full blur-2xl opacity-50 animate-pulse duration-3000"></div>
         <div className="absolute inset-0 bg-amber-200 dark:bg-amber-900 rounded-full blur-2xl opacity-40 translate-x-4 translate-y-4"></div>
         
         <div className="relative w-full h-full rounded-full border border-white/60 dark:border-white/10 bg-white/40 dark:bg-stone-900/40 backdrop-blur-md flex items-center justify-center shadow-sm overflow-hidden transition-transform duration-700 group-hover:scale-105">
           <div className="relative flex items-center justify-center w-full h-full">
-            
-            {/* The S (Bottom Layer) */}
-            <span className="absolute font-serif italic text-4xl md:text-5xl text-amber-500/80 dark:text-amber-400/80 z-10 translate-x-6 translate-y-4">
-              S
-            </span>
 
-            {/* The Double-Barred Dollar Sign (Middle Layer) */}
-            <div className="absolute z-20 flex items-center justify-center opacity-40 dark:opacity-50">
-              <span className="font-serif text-5xl md:text-7xl text-stone-800 dark:text-white font-light leading-none">
+            {/* The Double-Barred Dollar Sign (Bottom Layer) */}
+            <div className="absolute z-10 flex items-center justify-center opacity-40 dark:opacity-50">
+              <span className="font-serif text-6xl md:text-8xl text-stone-800 dark:text-white font-light leading-none">
                 S
               </span>
               {/* Two vertical lines to create the double-barred $ */}
-              <div className="absolute flex gap-[6px] md:gap-[8px] h-[110%] top-[-5%]">
-                <div className="w-[2px] md:w-[3px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
-                <div className="w-[2px] md:w-[3px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
+              <div className="absolute flex gap-[8px] md:gap-[10px] h-[110%] top-[-5%]">
+                <div className="w-[3px] md:w-[4px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
+                <div className="w-[3px] md:w-[4px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
               </div>
             </div>
 
             {/* The H (Top Layer) */}
-            <span className="absolute font-serif text-5xl md:text-6xl text-rose-700 dark:text-rose-300 z-30 -translate-x-4 -translate-y-4 drop-shadow-[0_2px_8px_rgba(0,0,0,0.15)] dark:drop-shadow-[0_4px_8px_rgba(0,0,0,0.4)] font-medium">
+            <span className="absolute font-serif text-5xl md:text-6xl text-rose-700 dark:text-rose-300 z-20 drop-shadow-[0_2px_8px_rgba(0,0,0,0.15)] dark:drop-shadow-[0_4px_8px_rgba(0,0,0,0.4)] font-medium">
               H
             </span>
 
