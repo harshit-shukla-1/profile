@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { Hero } from "@/components/Hero";
 import { ProfessionalTab } from "@/components/ProfessionalTab";
 import { PersonalTab } from "@/components/PersonalTab";
-import { MadeWithDyad } from "@/components/made-with-dyad";
 
 const Index = () => {
   const [activeTab, setActiveTab] = useState<"professional" | "personal">("professional");
@@ -91,9 +90,6 @@ const Index = () => {
 
       </div>
       
-      <div className="pb-8 relative z-10">
-        <MadeWithDyad />
-      </div>
     </div>
   );
 };
