@@ -15,15 +15,29 @@ export const Hero = ({ onNavigate }: HeroProps) => {
         
         <div className="relative w-full h-full rounded-full border border-white/60 dark:border-white/10 bg-white/40 dark:bg-stone-900/40 backdrop-blur-md flex items-center justify-center shadow-sm overflow-hidden transition-transform duration-700 group-hover:scale-105">
           <div className="relative flex items-center justify-center drop-shadow-sm w-full h-full">
-            <span className="absolute font-serif text-4xl md:text-5xl text-rose-800 dark:text-rose-200 z-10 -translate-x-5 -translate-y-2 mix-blend-multiply dark:mix-blend-screen opacity-90">
-              H
-            </span>
-            <span className="absolute font-serif text-5xl md:text-7xl text-stone-800/30 dark:text-white/30 z-20 font-light">
-              $
-            </span>
-            <span className="absolute font-serif italic text-4xl md:text-5xl text-amber-500 dark:text-amber-400 z-30 translate-x-5 translate-y-3 mix-blend-multiply dark:mix-blend-screen">
+            
+            {/* The S (Bottom Layer) */}
+            <span className="absolute font-serif italic text-4xl md:text-5xl text-amber-500 dark:text-amber-400 z-10 translate-x-5 translate-y-4 mix-blend-multiply dark:mix-blend-screen">
               S
             </span>
+
+            {/* The Double-Barred Dollar Sign (Middle Layer) */}
+            <div className="absolute z-20 flex items-center justify-center">
+              <span className="font-serif text-5xl md:text-7xl text-stone-800/30 dark:text-white/30 font-light leading-none">
+                S
+              </span>
+              {/* Two vertical lines to create the double-barred $ */}
+              <div className="absolute flex gap-[6px] md:gap-[8px] h-[110%] top-[-5%]">
+                <div className="w-[2px] md:w-[3px] h-full bg-stone-400/50 dark:bg-white/30 rounded-full"></div>
+                <div className="w-[2px] md:w-[3px] h-full bg-stone-400/50 dark:bg-white/30 rounded-full"></div>
+              </div>
+            </div>
+
+            {/* The H (Top Layer) */}
+            <span className="absolute font-serif text-4xl md:text-5xl text-rose-800 dark:text-rose-200 z-30 -translate-x-5 -translate-y-4 mix-blend-multiply dark:mix-blend-screen opacity-90">
+              H
+            </span>
+
           </div>
         </div>
       </div>
