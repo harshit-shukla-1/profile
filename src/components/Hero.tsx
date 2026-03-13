@@ -1,17 +1,27 @@
 import React from 'react';
 import { Terminal, Shield, Landmark } from 'lucide-react';
 
-export const Hero = () => {
+interface HeroProps {
+  onNavigate: (sectionId: string) => void;
+}
+
+export const Hero = ({ onNavigate }: HeroProps) => {
   return (
     <div className="flex flex-col items-center text-center space-y-8 py-16 animate-in fade-in slide-in-from-bottom-8 duration-1000">
-      {/* Soft, glowing avatar placeholder */}
-      <div className="relative w-32 h-32 md:w-40 md:h-40">
+      {/* Soft, glowing avatar placeholder with H & S Monogram */}
+      <div className="relative w-32 h-32 md:w-40 md:h-40 group cursor-default">
         <div className="absolute inset-0 bg-rose-300 dark:bg-rose-900 rounded-full blur-2xl opacity-50 animate-pulse duration-3000"></div>
         <div className="absolute inset-0 bg-amber-200 dark:bg-amber-900 rounded-full blur-2xl opacity-40 translate-x-4 translate-y-4"></div>
-        <div className="relative w-full h-full rounded-full border border-white/60 dark:border-white/10 bg-white/40 dark:bg-stone-900/40 backdrop-blur-md flex items-center justify-center shadow-sm">
-          <span className="font-serif italic text-4xl md:text-5xl text-rose-800 dark:text-rose-200">
-            DE
-          </span>
+        
+        <div className="relative w-full h-full rounded-full border border-white/60 dark:border-white/10 bg-white/40 dark:bg-stone-900/40 backdrop-blur-md flex items-center justify-center shadow-sm overflow-hidden transition-transform duration-700 group-hover:scale-105">
+          <div className="relative flex items-center justify-center drop-shadow-sm">
+            <span className="font-serif text-5xl md:text-7xl text-rose-800 dark:text-rose-200 z-10 translate-x-2 -translate-y-2 mix-blend-multiply dark:mix-blend-screen opacity-90">
+              H
+            </span>
+            <span className="font-serif italic text-4xl md:text-6xl text-amber-500 dark:text-amber-400 z-20 -translate-x-3 translate-y-3 mix-blend-multiply dark:mix-blend-screen">
+              S
+            </span>
+          </div>
         </div>
       </div>
       
@@ -26,17 +36,32 @@ export const Hero = () => {
       </div>
 
       <div className="flex flex-wrap justify-center gap-4 pt-6">
-        <Badge icon={<Terminal size={14} />} text="Data Engineering" />
-        <Badge icon={<Shield size={14} />} text="Defense Innovation" />
-        <Badge icon={<Landmark size={14} />} text="History Buff" />
+        <Badge 
+          icon={<Terminal size={14} />} 
+          text="Data Engineering" 
+          onClick={() => onNavigate('data-engineering')}
+        />
+        <Badge 
+          icon={<Shield size={14} />} 
+          text="Defense Innovation" 
+          onClick={() => onNavigate('defense-innovation')}
+        />
+        <Badge 
+          icon={<Landmark size={14} />} 
+          text="History Buff" 
+          onClick={() => onNavigate('history-buff')}
+        />
       </div>
     </div>
   );
 };
 
-const Badge = ({ icon, text }: { icon: React.ReactNode; text: string }) => (
-  <div className="flex items-center space-x-2 px-5 py-2.5 bg-white/60 dark:bg-stone-900/60 backdrop-blur-sm rounded-full border border-rose-100 dark:border-rose-900/50 text-stone-700 dark:text-stone-300 text-sm tracking-wide transition-all hover:bg-white/80 dark:hover:bg-stone-800/80 hover:scale-105 duration-300">
+const Badge = ({ icon, text, onClick }: { icon: React.ReactNode; text: string; onClick: () => void }) => (
+  <button 
+    onClick={onClick}
+    className="flex items-center space-x-2 px-5 py-2.5 bg-white/60 dark:bg-stone-900/60 backdrop-blur-sm rounded-full border border-rose-100 dark:border-rose-900/50 text-stone-700 dark:text-stone-300 text-sm tracking-wide transition-all hover:bg-white/80 dark:hover:bg-stone-800/80 hover:scale-105 duration-300 focus:outline-none focus:ring-2 focus:ring-rose-500/50"
+  >
     <span className="text-rose-500 dark:text-rose-400">{icon}</span>
     <span className="font-medium">{text}</span>
-  </div>
+  </button>
 );

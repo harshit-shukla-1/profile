@@ -7,7 +7,7 @@ export const ProfessionalTab = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         
         {/* Data Engineering Card */}
-        <div className="group bg-white/40 dark:bg-stone-900/40 backdrop-blur-xl p-10 rounded-[2.5rem] border border-white/60 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
+        <div id="data-engineering" className="scroll-mt-24 group bg-white/40 dark:bg-stone-900/40 backdrop-blur-xl p-10 rounded-[2.5rem] border border-white/60 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-rose-100 dark:bg-rose-950/30 rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2 group-hover:opacity-80 transition-opacity duration-500"></div>
           
           <div className="relative z-10">
@@ -29,7 +29,7 @@ export const ProfessionalTab = () => {
         </div>
 
         {/* Defense Innovation Card */}
-        <div className="group bg-white/40 dark:bg-stone-900/40 backdrop-blur-xl p-10 rounded-[2.5rem] border border-white/60 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
+        <div id="defense-innovation" className="scroll-mt-24 group bg-white/40 dark:bg-stone-900/40 backdrop-blur-xl p-10 rounded-[2.5rem] border border-white/60 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
           <div className="absolute top-0 left-0 w-64 h-64 bg-amber-100 dark:bg-amber-950/20 rounded-full blur-3xl opacity-50 -translate-y-1/2 -translate-x-1/2 group-hover:opacity-80 transition-opacity duration-500"></div>
           
           <div className="relative z-10">
@@ -51,7 +51,7 @@ export const ProfessionalTab = () => {
         </div>
 
         {/* History Buff Card - Full Width */}
-        <div className="md:col-span-2 group bg-gradient-to-br from-rose-900 to-stone-900 p-10 md:p-14 rounded-[2.5rem] shadow-xl text-stone-100 overflow-hidden relative">
+        <div id="history-buff" className="scroll-mt-24 md:col-span-2 group bg-gradient-to-br from-rose-900 to-stone-900 p-10 md:p-14 rounded-[2.5rem] shadow-xl text-stone-100 overflow-hidden relative">
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1461360370896-922624d12aa1?q=80&w=2074&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay"></div>
           <div className="absolute right-0 bottom-0 w-[30rem] h-[30rem] bg-rose-500/20 rounded-full blur-[100px] translate-x-1/3 translate-y-1/3"></div>
           
