@@ -14,27 +14,27 @@ export const Hero = ({ onNavigate }: HeroProps) => {
         <div className="absolute inset-0 bg-amber-200 dark:bg-amber-900 rounded-full blur-2xl opacity-40 translate-x-4 translate-y-4"></div>
         
         <div className="relative w-full h-full rounded-full border border-white/60 dark:border-white/10 bg-white/40 dark:bg-stone-900/40 backdrop-blur-md flex items-center justify-center shadow-sm overflow-hidden transition-transform duration-700 group-hover:scale-105">
-          <div className="relative flex items-center justify-center drop-shadow-sm w-full h-full">
+          <div className="relative flex items-center justify-center w-full h-full">
             
             {/* The S (Bottom Layer) */}
-            <span className="absolute font-serif italic text-4xl md:text-5xl text-amber-500 dark:text-amber-400 z-10 translate-x-5 translate-y-4 mix-blend-multiply dark:mix-blend-screen">
+            <span className="absolute font-serif italic text-4xl md:text-5xl text-amber-500/80 dark:text-amber-400/80 z-10 translate-x-6 translate-y-4">
               S
             </span>
 
             {/* The Double-Barred Dollar Sign (Middle Layer) */}
-            <div className="absolute z-20 flex items-center justify-center">
-              <span className="font-serif text-5xl md:text-7xl text-stone-800/30 dark:text-white/30 font-light leading-none">
+            <div className="absolute z-20 flex items-center justify-center opacity-40 dark:opacity-50">
+              <span className="font-serif text-5xl md:text-7xl text-stone-800 dark:text-white font-light leading-none">
                 S
               </span>
               {/* Two vertical lines to create the double-barred $ */}
               <div className="absolute flex gap-[6px] md:gap-[8px] h-[110%] top-[-5%]">
-                <div className="w-[2px] md:w-[3px] h-full bg-stone-400/50 dark:bg-white/30 rounded-full"></div>
-                <div className="w-[2px] md:w-[3px] h-full bg-stone-400/50 dark:bg-white/30 rounded-full"></div>
+                <div className="w-[2px] md:w-[3px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
+                <div className="w-[2px] md:w-[3px] h-full bg-stone-800 dark:bg-white rounded-full"></div>
               </div>
             </div>
 
             {/* The H (Top Layer) */}
-            <span className="absolute font-serif text-4xl md:text-5xl text-rose-800 dark:text-rose-200 z-30 -translate-x-5 -translate-y-4 mix-blend-multiply dark:mix-blend-screen opacity-90">
+            <span className="absolute font-serif text-5xl md:text-6xl text-rose-700 dark:text-rose-300 z-30 -translate-x-4 -translate-y-4 drop-shadow-[0_2px_8px_rgba(0,0,0,0.15)] dark:drop-shadow-[0_4px_8px_rgba(0,0,0,0.4)] font-medium">
               H
             </span>
 
