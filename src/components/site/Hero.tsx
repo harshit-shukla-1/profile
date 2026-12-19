@@ -92,13 +92,25 @@ export const Hero = () => {
             <div className="absolute -inset-px rounded-[2rem] bg-gradient-to-b from-foreground/15 to-transparent" aria-hidden />
             <div className="relative h-full overflow-hidden rounded-[2rem] border border-border/60 bg-card">
               {site.photo ? (
-                <img
-                  src={site.photo}
-                  alt={`Portrait of ${site.name}`}
-                  className="h-full w-full object-cover"
-                  loading="eager"
-                  decoding="async"
-                />
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcSet="/harshit-480.webp 480w, /harshit-800.webp 800w"
+                    sizes="(min-width: 768px) 300px, 80vw"
+                  />
+                  <img
+                    src={site.photo}
+                    srcSet="/harshit-480.jpg 480w, /harshit-800.jpg 800w"
+                    sizes="(min-width: 768px) 300px, 80vw"
+                    width={800}
+                    height={1000}
+                    alt={`Portrait of ${site.name}`}
+                    className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out hover:scale-[1.03]"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                  />
+                </picture>
               ) : (
                 <div className="flex h-full flex-col items-center justify-center gap-6 bg-[radial-gradient(circle_at_30%_20%,hsl(var(--brand)/0.18),transparent_60%)]">
                   <Monogram className="text-8xl" />

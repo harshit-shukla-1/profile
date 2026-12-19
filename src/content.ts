@@ -1,9 +1,8 @@
 /**
  * All the words on the site live here, so they are easy to edit.
  *
- * Anything left as an empty string ("") shows up on the preview as a dashed
- * "Add ..." placeholder, so nothing invented ever goes live. Fill these in:
- *   - photo (a path in /public, e.g. "/harshit.jpg")
+ * Anything left as an empty string ("") shows up as a dashed "Add ..."
+ * placeholder, so nothing invented ever goes live.
  */
 
 export const site = {
@@ -12,7 +11,7 @@ export const site = {
   role: "Data Engineer",
   location: "Bengaluru, India",
   url: "https://harshitshukla.in",
-  photo: "", // e.g. "/harshit.jpg" (put the file in /public)
+  photo: "/harshit-800.jpg", // webp versions sit beside it in /public
 };
 
 export const contact = {
