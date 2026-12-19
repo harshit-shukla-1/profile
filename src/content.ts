@@ -19,7 +19,7 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/harshitshukla6174/",
   github: "https://github.com/harshit-shukla-1",
   resume: "/harshit-shukla-resume.pdf",
-  medium: "https://medium.com/@starkjarvis1997",
+  blog: "https://myblogs.co/u/stark",
 };
 
 export const hero = {
