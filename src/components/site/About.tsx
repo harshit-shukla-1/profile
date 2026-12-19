@@ -1,5 +1,5 @@
 import React from "react";
-import { about } from "@/content";
+import { about, stats } from "@/content";
 import { Reveal } from "./Reveal";
 
 export const About = () => (
@@ -28,6 +28,21 @@ export const About = () => (
             </Reveal>
           ))}
         </div>
+        <Reveal delay={320}>
+          <dl className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-[1.5rem] border border-border/70 bg-border/70 sm:grid-cols-3">
+            {stats.map((s) => (
+              <div key={s.label} className="bg-background p-6">
+                <dt className="sr-only">{s.label}</dt>
+                <dd>
+                  <span className="block font-serif text-5xl tracking-tight">
+                    {s.value}
+                  </span>
+                  <span className="mt-2 block text-sm leading-snug text-muted-foreground">{s.label}</span>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
       </div>
     </div>
   </section>

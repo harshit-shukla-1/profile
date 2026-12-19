@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowUpRight, Check, Copy, Github, Linkedin } from "lucide-react";
+import { ArrowUpRight, Check, Copy, FileText, Github, Linkedin, PenLine } from "lucide-react";
 import { contact } from "@/content";
 import { Placeholder } from "./Placeholder";
 import { Reveal } from "./Reveal";
@@ -73,6 +73,8 @@ export const Contact = () => {
         <Reveal delay={320} className="mt-16 grid gap-px overflow-hidden rounded-[1.5rem] border border-border/70 bg-border/70 sm:grid-cols-2">
           <SocialRow href={contact.linkedin} label="LinkedIn" handle="harshitshukla6174" icon={<Linkedin size={18} strokeWidth={1.6} />} />
           <SocialRow href={contact.github} label="GitHub" handle="harshit-shukla-1" icon={<Github size={18} strokeWidth={1.6} />} />
+          <SocialRow href={contact.medium} label="Medium" handle="Blog" icon={<PenLine size={18} strokeWidth={1.6} />} />
+          <SocialRow href={contact.resume} label="Résumé" handle="PDF, one page" icon={<FileText size={18} strokeWidth={1.6} />} />
         </Reveal>
       </div>
     </section>

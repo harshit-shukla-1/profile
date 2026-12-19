@@ -112,7 +112,7 @@ export const Hero = () => {
                     {site.role}
                   </p>
                 </div>
-                <span className="font-mono text-[11px] text-muted-foreground">IN</span>
+                <span className="font-mono text-[11px] text-muted-foreground">{site.location}</span>
               </div>
             </div>
           </div>
